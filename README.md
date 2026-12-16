@@ -1,37 +1,26 @@
 # Alex Aidun
 
-I make complex systems easier to use. I design tools and workflows, help people put AI to work, and build games to explore ideas.
+Power IC, People Manager and Leader. Enterprise grade AI adoption, operations, governance, product and innovation. Plus a whole lot of fun on the side
 
-I start with a real task, build something others can reuse, and change the tools when they get in the way. I care about what we choose to build and whether it helps people do the work.
+**AI Lab & Adoption Manager** at Automattic · OpenAI Champions program participant
 
-**Design is the premium.**
+[aydoon.com](https://aydoon.com/) · [LinkedIn](https://www.linkedin.com/in/aaidun/) · [Email](mailto:bobuel@gmail.com)
 
-Selected work: [AI tools and adoption at Automattic](https://aydoon.com/case-studies/enterprise-ai-adoption-automattic) · [AI product leadership at Dremio](https://aydoon.com/case-studies/ai-product-leadership-dremio).
+## [Plugins / Skills](https://aydoon.com/plugins)
 
-[Website](https://aydoon.com/) · [LinkedIn](https://www.linkedin.com/in/aaidun/) · [Email](mailto:bobuel@gmail.com)
+- **[Bloom's Taxonomy Quiz Builder](https://github.com/bobuel/bloom-taxonomy-quiz-builder-skill)** — Build a quiz from your own materials, one question at each of Bloom’s six levels. Based on BloomGPT, which received 1,000+ uses.
+- **[Event Trip Planning](https://github.com/bobuel/eventer-plugin)** — Plan a group trip and keep rooms, meals, guests, and rides in sync as plans change.
 
-## Plugins / Skills
+## [Tinkering](https://aydoon.com/tinkering)
 
-- **[Bloom Quiz Builder](https://github.com/bobuel/bloom-taxonomy-quiz-builder-skill)** — turn source material into questions across Bloom’s six levels, with answer evidence and teacher review. [Case study](https://aydoon.com/case-studies/bloom-assessment-workflow).
-- **[Certification Workshop](https://github.com/bobuel/certification-workshop)** — build and maintain certification programs, from source material and job tasks through assessments, review, and pilots. [Case study](https://aydoon.com/case-studies/certification-workshop).
-- **[Eventer](https://github.com/bobuel/eventer-plugin)** — plan group trips, retreats, and weekends, keeping guests, rooms, meals, and rides aligned as plans change. [Case study](https://aydoon.com/case-studies/eventer-planning-workflow).
+- **[Little World · Kid OS](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kid.
+- **Scene** · Private prototype — Turn a photo into an original instrumental soundtrack and guide the music with your voice.
+- **Informa** · Private prototype — A briefing tool I built to explore source reliability, cost controls, audio, and delivery checks.
+- **[Kid Comic Storyteller](https://comic-voice-storyteller-422126580965.us-west1.run.app/)** — Turn a child’s spoken story into a narrated comic.
 
-[Browse plugins / skills →](https://aydoon.com/plugins)
+## [Games](https://aydoon.com/games)
 
-## Tools
-
-- **[Model advisor](https://github.com/bobuel/model-advisor)** — a local research prototype for task-aware model recommendations and evaluation; public hosting is on hold.
-- **[Retrieval Guard](https://github.com/bobuel/retrieval-guard)** — experimental Python tools for retrieval regression checks and near-miss filtering; evaluation is ongoing.
-
-[Browse tools →](https://aydoon.com/tools)
-
-## Games
-
-- **[Iron Hand: Sector 13](https://bobuel.github.io/ironhand-rpg/)** — a playable cyberpunk RPG with poker combat and a 13-chapter campaign.
-- **[Manymade](https://github.com/bobuel/manymade)** — a browser RPG prototype with branching character builds; the larger campaign is still in development.
-
-[Browse games →](https://aydoon.com/games)
-
-## Explore further
-
-[Work](https://aydoon.com/) · [Writing](https://aydoon.com/writing) · [About](https://aydoon.com/about) · [All public repositories](https://github.com/bobuel?tab=repositories)
+- **[Iron Hand: Sector 13](https://bobuel.github.io/ironhand-rpg/)** — A cyberpunk RPG with five-card poker combat, thirteen chapters, and three endings.
+- **[Blackout NYC](https://play.unity.com/en/games/9e44ac01-18b0-41dc-93ba-cc2e7dd51e09/blackout)** · Beta — Cross seven neighborhoods during the 1977 blackout. For mature audiences.
+- **[Brassline](https://play.unity.com/en/games/8fd84752-f3ab-4436-afa4-68418daae7e0/brassline)** — A steampunk train heist with turn-based combat.
+- **[CLASH Duel](https://clash-duel.space.fast/)** — Play rock, paper, scissors against a bot or a friend. Upgrade your moves between rounds.
