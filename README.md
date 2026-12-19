@@ -13,9 +13,9 @@ Power IC, People Manager and Leader. Enterprise grade AI adoption, operations, g
 
 ## [Tinkering](https://aydoon.com/tinkering)
 
-- **[Little World · Kid OS](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kid.
-- **Scene** · Private prototype — Turn a photo into an original instrumental soundtrack and guide the music with your voice.
-- **Informa** · Private prototype — A briefing tool I built to explore source reliability, cost controls, audio, and delivery checks.
+- **[Little World Phone App](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kid.
+- **Scene** · Private prototype — I built a web app hosted on Railway that turns your camera feed into music.
+- **[Informa](https://bobuel.github.io/informa-daily/)** — Informa tracks AI news and trends and publishes a daily intelligence brief.
 - **[Kid Comic Storyteller](https://comic-voice-storyteller-422126580965.us-west1.run.app/)** — Turn a child’s spoken story into a narrated comic.
 
 ## [Games](https://aydoon.com/games)
