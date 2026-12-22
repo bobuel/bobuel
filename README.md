@@ -4,20 +4,15 @@ Power IC, People Manager and Leader. Enterprise grade AI adoption, operations, g
 
 **AI Lab & Adoption Manager** at Automattic · OpenAI Champions program participant
 
-[aydoon.com](https://aydoon.com/) · [LinkedIn](https://www.linkedin.com/in/aaidun/) · [Email](mailto:bobuel@gmail.com)
+[aydoon.com](https://aydoon.com/) · [About](https://aydoon.com/about) · [LinkedIn](https://www.linkedin.com/in/aaidun/) · [Email](mailto:bobuel@gmail.com)
 
-## [Plugins / Skills](https://aydoon.com/plugins)
-
-- **[Bloom's Taxonomy Quiz Builder](https://github.com/bobuel/bloom-taxonomy-quiz-builder-skill)** — Build a quiz from your own materials, one question at each of Bloom’s six levels. Based on BloomGPT, which received 1,000+ uses.
-- **[Event Trip Planning](https://github.com/bobuel/eventer-plugin)** — Plan a group trip and keep rooms, meals, guests, and rides in sync as plans change.
-
-## [Tinkering](https://aydoon.com/tinkering)
-
-- **[Little World Phone App](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kid.
-- **[Little World 3D](https://bobuel.github.io/LittleWorld/)** — Explore a 3D toy town. Visit the firehouse, shop and cook, or ride the train around the island.
-- **Scene** · Private prototype — I built a web app hosted on Railway that turns your camera feed into music.
 - **[Informa](https://bobuel.github.io/informa-daily/)** — Informa tracks AI news and trends and publishes a daily intelligence brief.
+- **[Event Trip Planning](https://github.com/bobuel/eventer-plugin)** — Plan a group trip and keep rooms, meals, guests, and rides in sync as plans change.
+- **[Bloom's Taxonomy Quiz Builder](https://github.com/bobuel/bloom-taxonomy-quiz-builder-skill)** — Build a quiz from your own materials, one question at each of Bloom’s six levels. Based on BloomGPT, which received 1,000+ uses.
+- **[Little World 3D](https://bobuel.github.io/LittleWorld/)** — Explore a 3D toy town. Visit the firehouse, shop and cook, or ride the train around the island.
+- **[Little World Phone App](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kid.
 - **[Kid Comic Storyteller](https://comic-voice-storyteller-422126580965.us-west1.run.app/)** — Turn a child’s spoken story into a narrated comic.
+- **Scene** · Private prototype — I built a web app hosted on Railway that turns your camera feed into music.
 
 ## [Games](https://aydoon.com/games)
 
