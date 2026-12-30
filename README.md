@@ -16,8 +16,8 @@ Power IC, People Manager and Leader. Enterprise grade AI adoption, operations, g
 
 ## [Games](https://aydoon.com/games)
 
-- **[Brassline](https://play.unity.com/en/games/8fd84752-f3ab-4436-afa4-68418daae7e0/brassline)** — A steampunk train heist with turn-based combat.
-- **[Blackout](https://play.unity.com/en/games/9e44ac01-18b0-41dc-93ba-cc2e7dd51e09/blackout)** · Beta — Cross seven neighborhoods during the 1977 blackout. For mature audiences.
-- **[Blood and Brass](https://play.unity.com/en/games/f6042d7e-cf73-49b0-8233-3dd6f967ff89/bloodbrass)** — Customize a diesel-powered mech in this Scythe-inspired RPG.
-- **[Squad RPG Autobattler](https://bobuel.github.io/quiet-years-autobattler/)** — Defend a British motorway service station against three waves of raiders. Let the squad fight on its own or take control of any survivor.
-- **[Hoof Havoc](https://hoof-havoc.isbaba.chatgpt.site/)** — Fight through ten levels on horseback, steal a rival’s mount, or race against up to three friends.
+- **[Brassline](https://play.unity.com/en/games/8fd84752-f3ab-4436-afa4-68418daae7e0/brassline)** — Steampunk turn based train take over
+- **[Blackout](https://play.unity.com/en/games/9e44ac01-18b0-41dc-93ba-cc2e7dd51e09/blackout)** · Beta — Survive NYC during 1977 NYC Blackout
+- **[Blood and Brass](https://play.unity.com/en/games/f6042d7e-cf73-49b0-8233-3dd6f967ff89/bloodbrass)** — Fuse with diesel-powered mech technology
+- **[Squad Autobattler](https://bobuel.github.io/quiet-years-autobattler/)** — Customize and level up your squad, take control if you want
+- **[Hoof Havoc](https://bobuel.github.io/Hoof-havoc/)** — Fight through ten levels on horseback, steal a rival’s mount, or race against up to three friends.
