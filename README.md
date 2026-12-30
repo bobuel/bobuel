@@ -9,7 +9,7 @@ Power IC, People Manager and Leader. Enterprise grade AI adoption, operations, g
 - **[Informa](https://bobuel.github.io/informa-daily/)** — Informa tracks AI news and trends and publishes a daily intelligence brief.
 - **[Bloom's Taxonomy Quiz Builder](https://github.com/bobuel/bloom-taxonomy-quiz-builder-skill)** — Build a quiz from your own materials, one question at each of Bloom’s six levels. Based on BloomGPT, which received 1,000+ uses.
 - **[Little World 3D](https://bobuel.github.io/LittleWorld/)** — 3D toy town for toddlers - firehouse, shop, cook, train and more. Building with my kids.
-- **[Little World Phone App](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kid.
+- **[Little World Phone App](https://kidos.isbaba.chatgpt.site)** — Interactive fun and learning that I am building with my kids.
 - **[Event Trip Planning](https://github.com/bobuel/eventer-plugin)** — Plugin to plan a group trip, retreat, or weekend, keeping guests, rooms, meals, rides, and follow-through aligned as plans change. Twelve skills and worked examples using fictional data.
 - **[Kid Comic Storyteller](https://comic-voice-storyteller-422126580965.us-west1.run.app/)** — Collaborative visual storytelling for toddlers
 - **Scene** · Private prototype — Turn your camera feed into music with a web app hosted on Railway.
